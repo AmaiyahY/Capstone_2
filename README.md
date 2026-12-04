@@ -27,4 +27,4 @@ State #2: Massachusetts(Northeast)
 - total sales revenue per month by category
 
 # 10min Presentation Video
-Video - [Video Link will be shared soon]
+Video - [https://docs.google.com/videos/d/17n0GqofvUK5_-joidaA1NZSaf5HjTU7P9xc2aFtN3MQ/play?usp=sharing]
